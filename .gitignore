@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Cloudflare credentials (cert.pem, *.json — berisi rahasia)
+cloudflared/
+
+# Docker volumes
+postgres_data/
+pgadmin_data/
+
+# OS files
+.DS_Store
+Thumbs.db
